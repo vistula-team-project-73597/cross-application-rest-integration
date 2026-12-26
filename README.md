@@ -7,10 +7,12 @@ The catalog lets users create, read, update and delete local products. The partn
 | Submission link | Status |
 |---|---|
 | Own GitHub repository | https://github.com/vistula-team-project-73597/cross-application-rest-integration |
-| Own public application | Pending deployment |
+| Own public application | https://vistula-catalog-73597.onrender.com/ |
 | Partner name and student ID | Mykhailo Sivak · **72924** |
 | Partner GitHub repository | Pending |
 | Partner public application | Pending |
+
+The [public products API](https://vistula-catalog-73597.onrender.com/api/products) returns the local catalog. The partner integration will be enabled once its public API URL is available.
 
 ## Architecture
 
