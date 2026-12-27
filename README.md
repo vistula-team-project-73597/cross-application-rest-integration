@@ -9,10 +9,10 @@ The catalog lets users create, read, update and delete local products. The partn
 | Own GitHub repository | https://github.com/vistula-team-project-73597/cross-application-rest-integration |
 | Own public application | https://vistula-catalog-73597.onrender.com/ |
 | Partner name and student ID | Mykhailo Sivak · **72924** |
-| Partner GitHub repository | Pending |
-| Partner public application | Pending |
+| Partner GitHub repository | https://github.com/vistula-team-project-72924-new/Cross-Application-REST-API-Integration |
+| Partner public application | https://vistula-catalog-72924.onrender.com/ |
 
-The [public products API](https://vistula-catalog-73597.onrender.com/api/products) returns the local catalog. The partner integration will be enabled once its public API URL is available.
+Each deployment exposes its local catalog through its own products API. Both external endpoints were verified against the other deployment's local catalog. [Damir's products API](https://vistula-catalog-73597.onrender.com/api/products) · [Mykhailo's products API](https://vistula-catalog-72924.onrender.com/api/products)
 
 ## Architecture
 
@@ -88,6 +88,10 @@ For invalid input the API returns 400, for an absent product it returns 404, and
 Application data is stored in Supabase in production. The SQLite file is for local development.
 
 ## Screenshots
+
+The public deployment shows products from its own database and the partner API in separate sections.
+
+![Our and partner products on the deployed catalog](docs/public-integration.png)
 
 The local integration check uses two separate SQLite databases.
 
